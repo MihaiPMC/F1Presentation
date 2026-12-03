@@ -4,6 +4,8 @@ A static Formula 1 fan site with team and driver profiles, circuits, statistics,
 
 [Open the live site](https://mihaipmc.github.io/F1Presentation/)
 
+![F1 Fan Hub showing team cards and driver lineups](docs/teams.webp)
+
 ## Run locally
 
 From the repository root, start a local server with Python 3.
