@@ -19,3 +19,7 @@ Open [localhost:8000](http://localhost:8000). The site loads JSON over HTTP. The
 - `data/` contains the circuits, drivers, statistics, and quiz questions.
 - `images/` contains the visual assets.
 - `script/` and `styles/` contain the JavaScript and CSS for each page.
+
+## Related project
+
+[Formula One Oracle Database](https://github.com/MihaiPMC/formula-one-oracle-database) models racing seasons, standings, driver contracts, and team budgets in Oracle SQL and PL/SQL.
